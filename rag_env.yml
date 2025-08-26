@@ -1,0 +1,14 @@
+name: rag_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - haystack-ai==2.17.1
+      - haystack-experimental==0.12.0
+      - google-genai-haystack==2.1.1
+      - sentence_transformers==5.1.0
+      - python-dotenv==1.1.1
+      - streamlit==1.48.1
+
