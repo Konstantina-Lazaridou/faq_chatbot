@@ -1,0 +1,12 @@
+"""
+Here is a question: {{question}}
+Here is some structured information wrapped in single quotes that you should consider:
+Information:
+'
+{% for document in documents %}
+    {{ document.content }}
+{% endfor %}
+'
+Please answer the question based on the provided information.
+If you cannot answer the question based on the provided information, answer: NONE
+"""
